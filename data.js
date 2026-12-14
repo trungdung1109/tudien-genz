@@ -1,4 +1,4 @@
-const currentDictionary = [
+[
   {
     "word": "10 điểm không có nhưng",
     "category": "Thành ngữ hiện đại",
@@ -9239,4 +9239,4 @@ const currentDictionary = [
     "advice": "Cụm từ chuẩn mực, giàu cảm xúc nhân văn và tính truyền cảm hứng; hoàn toàn phù hợp để sử dụng trong mọi văn bản và bài thi.",
     "status": "approved"
   }
-];
+]
